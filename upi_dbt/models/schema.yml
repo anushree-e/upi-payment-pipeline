@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: stg_transactions
+    columns:
+      - name: txn_id
+        data_tests:
+          - unique
+          - not_null
