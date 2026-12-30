@@ -2,3 +2,4 @@ transactions.csv
 dbt-env/
 logs/
 .env
+checkpoint/
